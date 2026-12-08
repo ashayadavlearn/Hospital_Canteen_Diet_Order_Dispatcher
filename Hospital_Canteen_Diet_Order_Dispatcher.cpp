@@ -122,9 +122,14 @@ int main()
 {
     Diet diets[3];
 
-    diets[0] = {"General", "Rice, Dal, Vegetables"};
-    diets[1] = {"Diabetic", "Brown Bread, Salad"};
-    diets[2] = {"Low_Salt", "Soup, Fruits"};
+    diets[0].dietType = "General";
+    diets[0].allowedItems = "Rice, Dal, Vegetables";
+
+    diets[1].dietType = "Diabetic";
+    diets[1].allowedItems = "Brown Bread, Salad";
+
+    diets[2].dietType = "Low_Salt";
+    diets[2].allowedItems = "Soup, Fruits";
 
     Canteen canteen;
 

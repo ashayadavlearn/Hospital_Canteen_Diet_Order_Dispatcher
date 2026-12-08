@@ -124,7 +124,7 @@ int main()
 
     diets[0] = {"General", "Rice, Dal, Vegetables"};
     diets[1] = {"Diabetic", "Brown Bread, Salad"};
-    diets[2] = {"Low Salt", "Soup, Fruits"};
+    diets[2] = {"Low_Salt", "Soup, Fruits"};
 
     Canteen canteen;
 
